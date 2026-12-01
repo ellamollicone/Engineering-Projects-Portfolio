@@ -160,9 +160,9 @@ footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;colo
     <h3>Design solution</h3>
     <p>We built a funnel solar oven: a laser-cut wooden box lined with cardboard and aluminum foil, with a removable glass pane on top. Four hinged flaps, each holding two 8 × 8 in mirrors, funnel sunlight into the box, and we prop them up to adjust the angle. The glass lets sunlight in while slowing heat loss, and the insulated, enclosed box limits losses from conduction and moving air. We also built a thermometer from an Arduino and a thermocouple to read the temperature.</p>
     <div class="shots">
-      <figure><img src="images/solar-oven-cad.jpg" alt="CAD rendering of the funnel solar oven with four hinged mirror flaps"><figcaption>CAD mockup of the final design</figcaption></figure>
-      <figure><img src="images/solar-oven-assembled.jpg" alt="The assembled solar oven on grass with its mirror flaps propped open"><figcaption>The assembled oven, set up for testing</figcaption></figure>
-      <figure><img src="images/solar-oven-thermometer.jpg" alt="A thermometer inside the foil-lined oven next to a cookie"><figcaption>Thermometer inside the oven</figcaption></figure>
+      <figure><img src="solar-oven-cad.jpg" alt="CAD rendering of the funnel solar oven with four hinged mirror flaps"><figcaption>CAD mockup of the final design</figcaption></figure>
+      <figure><img src="solar-oven-assembled.jpg" alt="The assembled solar oven on grass with its mirror flaps propped open"><figcaption>The assembled oven, set up for testing</figcaption></figure>
+      <figure><img src="solar-oven-thermometer.jpg" alt="A thermometer inside the foil-lined oven next to a cookie"><figcaption>Thermometer inside the oven</figcaption></figure>
     </div>
     <p>We compared three concepts (a mirror funnel, a mirror array, and a single foldable mirror) with a weighted priority matrix. Cost mattered most (0.36), followed by safety and availability of materials (0.22 each) and time (0.20). The foldable design scored highest (4.36 vs. 3.11 for the funnel), but we realized our criteria left out the ability to actually heat food. One mirror couldn’t do that well, so we chose the funnel.</p>
     <ul>
@@ -192,9 +192,9 @@ footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;colo
     <p>We built a secure outdoor locker: a 16 × 10 × 12 in wood box with a keypad lock, a display, and an 8 × 8 in aluminum heat plate. A student gets a one-time code and adds it to the delivery note. The driver enters it, the door unlocks, and a load cell under the plate senses the bag and turns on the heat. A thermostat cuts the heat once the plate reaches 120°F. At pickup the student enters their code, the weight drops, the heat shuts off, and the code resets.</p>
     <p>An Arduino handles the keypad, display, and code logic. A load cell with an HX711 amplifier detects the food. The heater runs only when both a MOSFET (food detected) and a W1209 thermostat relay (plate under 120°F) are on, all powered by a 12 V supply.</p>
     <div class="shots">
-      <figure><img src="images/food-locker-schematic.png" alt="Wiring schematic showing a 12 volt supply, MOSFET, W1209 thermostat, heating element, Arduino, HX711, and load cell"><figcaption>Wiring schematic: the heater runs only when both the MOSFET (food detected) and the W1209 (plate under 120°F) are on</figcaption></figure>
-      <figure><img src="images/food-locker-photo.jpg" alt="The wooden Food Locker with DoorDash, Uber Eats, and Grubhub signage on its door"><figcaption>The locker, with signage for delivery drivers</figcaption></figure>
-      <figure><img src="images/food-locker-drawing.png" alt="Isometric drawing of the locker, 16 by 10 by 12 inches, with numbered parts"><figcaption>Isometric drawing of the design (16 × 10 × 12 in, door drawn see-through)</figcaption></figure>
+      <figure><img src="food-locker-schematic.png" alt="Wiring schematic showing a 12 volt supply, MOSFET, W1209 thermostat, heating element, Arduino, HX711, and load cell"><figcaption>Wiring schematic: the heater runs only when both the MOSFET (food detected) and the W1209 (plate under 120°F) are on</figcaption></figure>
+      <figure><img src="food-locker-photo.jpg" alt="The wooden Food Locker with DoorDash, Uber Eats, and Grubhub signage on its door"><figcaption>The locker, with signage for delivery drivers</figcaption></figure>
+      <figure><img src="food-locker-drawing.png" alt="Isometric drawing of the locker, 16 by 10 by 12 inches, with numbered parts"><figcaption>Isometric drawing of the design (16 × 10 × 12 in, door drawn see-through)</figcaption></figure>
     </div>
     <ul>
       <li><strong>Cost:</strong> $181.37 of the $300 budget (60% used).</li>
